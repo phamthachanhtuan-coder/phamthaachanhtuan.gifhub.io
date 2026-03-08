@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Lời chúc 8/3</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+text-align:center;
+padding:50px;
+overflow:hidden;
+}
+
+.container{
+background:white;
+padding:40px;
+border-radius:15px;
+max-width:650px;
+margin:auto;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+position:relative;
+z-index:2;
+}
+
+h1{
+color:#ff4d6d;
+}
+
+input{
+padding:10px;
+width:70%;
+font-size:16px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+margin-top:15px;
+padding:10px 20px;
+font-size:16px;
+background:#ff4d6d;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff1f4b;
+}
+
+#message{
+margin-top:25px;
+font-size:18px;
+line-height:1.7;
+color:#333;
+}
+
+/* mưa tim */
+
+.heart{
+position:fixed;
+top:-10px;
+pointer-events:none;
+animation:fall linear forwards;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌸 MYSTERY BOX 8/3 🌸</h1>
+
+<p><b>Mời người phụ nữ / cô gái đặc biệt của hôm nay nhập tên của mình vào:</b></p>
+
+<input type="text" id="name" placeholder="Nhập tên của bạn">
+<br>
+<button onclick="showMessage()">Nhận lời chúc</button>
+
+<div id="message"></div>
+
+</div>
+
+<script>
+
+function showMessage(){
+
+let name=document.getElementById("name").value;
+
+if(name===""){
+alert("Bạn chưa nhập tên!");
+return;
+}
+
+let messages=[
+
+`💐 Chúc mừng ngày Quốc tế Phụ nữ 8/3, ${name}!  
+
+Hôm nay là một ngày đặc biệt để tôn vinh những người phụ nữ tuyệt vời như ${name}.  
+Chúc ${name} luôn xinh đẹp, luôn tự tin và luôn tỏa sáng theo cách riêng của mình.  
+
+Mong rằng cuộc sống của ${name} sẽ luôn tràn đầy niềm vui, những nụ cười rạng rỡ và thật nhiều điều may mắn.  
+Chúc cho mọi ước mơ của ${name} đều trở thành hiện thực và mọi khó khăn đều có thể vượt qua một cách mạnh mẽ.  
+
+Hy vọng ngày hôm nay ${name} sẽ nhận được thật nhiều hoa, quà và những lời chúc tốt đẹp nhất! 🌷`,
+
+`🌸 Nhân ngày 8/3, xin gửi đến ${name} những lời chúc tốt đẹp nhất!  
+
+Chúc ${name} luôn vui vẻ, hạnh phúc và tràn đầy năng lượng tích cực trong cuộc sống.  
+Mong rằng mỗi ngày trôi qua đều mang đến cho ${name} thêm nhiều niềm vui mới, nhiều trải nghiệm đáng nhớ và thật nhiều tiếng cười.  
+
+${name} xứng đáng với tất cả những điều tốt đẹp nhất trên thế giới này.  
+Chúc ${name} luôn được yêu thương, trân trọng và luôn gặp thật nhiều may mắn trên con đường mình đi.  
+
+Chúc ${name} có một ngày 8/3 thật ý nghĩa và tràn ngập hạnh phúc! 💖`,
+
+`💝 ${name} thân mến!  
+
+Ngày 8/3 là dịp để mọi người gửi những lời chúc tốt đẹp nhất đến những người phụ nữ tuyệt vời.  
+Và hôm nay, những lời chúc đó xin được gửi đến ${name}.  
+
+Chúc ${name} luôn mạnh mẽ, tự tin và luôn giữ được nụ cười tươi trên môi.  
+Mong rằng cuộc sống của ${name} sẽ luôn ngập tràn niềm vui, hạnh phúc và những điều bất ngờ tuyệt vời.  
+
+Hy vọng rằng mỗi ngày của ${name} đều sẽ là một ngày thật đẹp, thật ý nghĩa và đầy ắp những kỷ niệm đáng nhớ.  
+
+Chúc ${name} luôn thành công trong mọi điều mình làm và luôn tỏa sáng như một bông hoa rực rỡ! 🌹`,
+
+`🌷 ${name} à, hôm nay là ngày dành riêng để tôn vinh những người phụ nữ tuyệt vời.  
+
+Chúc ${name} luôn xinh đẹp, luôn vui vẻ và luôn tràn đầy năng lượng tích cực.  
+Mong rằng mọi điều tốt đẹp nhất trong cuộc sống sẽ luôn đến với ${name}.  
+
+Chúc cho những ước mơ của ${name} sẽ dần trở thành hiện thực,  
+những khó khăn sẽ trở thành bài học quý giá,  
+và những niềm vui sẽ ngày càng nhiều hơn trong cuộc sống.  
+
+Hy vọng ngày 8/3 của ${name} sẽ thật đặc biệt và đáng nhớ! 💐`,
+
+`💖 Gửi đến ${name} những lời chúc tốt đẹp nhất nhân ngày 8/3!  
+
+Chúc ${name} luôn rạng rỡ như những bông hoa mùa xuân,  
+luôn tràn đầy năng lượng và luôn mang đến niềm vui cho mọi người xung quanh.  
+
+Mong rằng cuộc sống của ${name} sẽ luôn đầy ắp những khoảnh khắc hạnh phúc,  
+những kỷ niệm đáng nhớ và những thành công đáng tự hào.  
+
+Chúc ${name} luôn được yêu thương, được trân trọng và luôn cảm thấy hạnh phúc mỗi ngày.  
+
+Hy vọng hôm nay sẽ là một ngày thật tuyệt vời đối với ${name}! 🌸`
+
+];
+
+let randomMessage = messages[Math.floor(Math.random()*messages.length)];
+
+document.getElementById("message").innerHTML=randomMessage;
+
+}
+
+/* mưa tim dày */
+
+function createHeart(){
+
+for(let i=0;i<6;i++){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="💖";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(Math.random()*25+15)+"px";
+
+heart.style.animationDuration=(Math.random()*3+2)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},5000);
+
+}
+
+}
+
+setInterval(createHeart,70);
+
+</script>
+
+</body>
+</html>
